@@ -386,4 +386,4 @@ I'm open to learning opportunities, collaboration, and connecting with developer
   <a href="https://www.linkedin.com/in/ahmed-ali-aldhmshi-603889406">LinkedIn</a> ·
   <a href="https://github.com/ahmedaldhmshidev-art">GitHub</a> ·
   <a href="https://wa.me/967771091519">WhatsApp</a>
-</p>
+</p> 
