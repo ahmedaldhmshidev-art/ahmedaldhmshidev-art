@@ -1,10 +1,12 @@
 <div align="center">
 
+<!-- Header -->
 # Ahmed Ali Aldhmshi
 
 **Computer Science Graduate · Android & Full-Stack Developer**  
 B.Sc. in Computer Science — Faculty of Engineering, Amran University (2022–2026), Yemen
 
+<!-- Contact Badges -->
 <p>
   <a href="https://www.linkedin.com/in/ahmed-ali-aldhmshi-603889406">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -20,11 +22,30 @@ B.Sc. in Computer Science — Faculty of Engineering, Amran University (2022–2
   </a>
 </p>
 
+<!-- Navigation Bar -->
+<p>
+  <a href="#-about-me">
+    <img src="https://img.shields.io/badge/About_Me-1E293B?style=flat-square" alt="About Me" />
+  </a>
+  <a href="#-academic-foundations">
+    <img src="https://img.shields.io/badge/Academic_Foundations-0F766E?style=flat-square" alt="Academic Foundations" />
+  </a>
+  <a href="#-featured-projects">
+    <img src="https://img.shields.io/badge/Projects-4F46E5?style=flat-square" alt="Projects" />
+  </a>
+  <a href="#-technical-skills">
+    <img src="https://img.shields.io/badge/Skills-D97706?style=flat-square" alt="Skills" />
+  </a>
+  <a href="#-github-analytics">
+    <img src="https://img.shields.io/badge/Analytics-334155?style=flat-square" alt="Analytics" />
+  </a>
+</p>
+
 </div>
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
 Software developer focused on building complete, maintainable systems — from clean mobile and web interfaces to the databases and APIs behind them.
 
@@ -34,22 +55,127 @@ Software developer focused on building complete, maintainable systems — from c
 
 ---
 
-## Academic Foundations
+## 🎓 Academic Foundations
 
 > **Highlight:** My **Oracle SQL Fundamentals** documentation was reviewed and officially approved by the Faculty of Engineering at Amran University as a scientific reference for the *Database Systems* course.
 
-| Domain | Core Focus | Applied Project & Resources |
-| :--- | :--- | :--- |
-| **Database Systems & SQL** | Relational modeling, joins, aggregations, subqueries, and Oracle SQL | [Oracle SQL Fundamentals](https://github.com/ahmedaldhmshidev-art/Oracle-SQL-Fundamentals) *(University-Approved Reference)* |
-| **Data Structures & Algorithms** | Arrays, linked lists, trees, sorting, recursion, DP, and Big-O analysis | [Algorithm Analysis (Kotlin)](https://github.com/ahmedaldhmshidev-art/Academic-Assignments/tree/main/Algorithm-Analysis-Project_%D9%83%D9%88%D8%AA%D9%84%D9%86) · [All Assignments](https://github.com/ahmedaldhmshidev-art/Academic-Assignments) |
-| **AI & Machine Learning** | CNNs, supervised/unsupervised learning, classification, clustering, association rules | [Heart Disease Data Mining (Weka)](https://github.com/ahmedaldhmshidev-art/Heart-Disease-Data-Mining) · [Object Detection (OpenCV)](https://github.com/ahmedaldhmshidev-art/ai-object-detection-things) |
-| **Software Engineering & Architecture** | System design, unidirectional data flow, separation of concerns (UI / Domain / Data) | [Now in Android Study](https://github.com/android/nowinandroid) · [SE Assignments](https://github.com/ahmedaldhmshidev-art/Academic-Assignments/tree/main/Software-Engineering-Assignments) |
-| **Compilers & Languages** | Lexical analysis (tokenization), problem-solving, OOP, and data analysis | [C++ Lexical Analyzers](https://github.com/ahmedaldhmshidev-art/Academic-Assignments/tree/main/%D8%A8%D9%86%D8%A7%D8%A1-%D9%85%D8%AA%D8%B1%D8%AC%D9%85%D8%A7%D8%AA-C%2B%2B-Compiler-Projects) · [Python](https://github.com/ahmedaldhmshidev-art/Academic-Assignments/tree/main/Python-Course-Assignments) · [Dart](https://github.com/ahmedaldhmshidev-art/Academic-Assignments/tree/main/Dart-Chapter-Assignments) |
-| **Data Management & Automation** | Desktop relational systems, formulas, and VBA workflow automation | [Access Employee System](https://github.com/ahmedaldhmshidev-art/Access-Employee-Management-System) · [Excel Functions](https://github.com/ahmedaldhmshidev-art/Excel-Functions-Practical-Projects) · [Excel VBA](https://github.com/ahmedaldhmshidev-art/Excel-VBA-Data-Management) |
+*(Click any card below to expand details and project links)*
+
+<details open>
+  <summary>
+    <img src="https://img.shields.io/badge/DATABASE_SYSTEMS_%26_SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Database Systems & SQL" />
+    <img src="https://img.shields.io/badge/University_Approved-16A34A?style=flat-square" alt="University Approved" />
+  </summary>
+  <br />
+  <p><strong>Core Focus:</strong> Relational modeling, normalization, complex joins, aggregations, subqueries, and Oracle SQL.</p>
+  <p><strong>Applied Highlight:</strong> A documented walkthrough featuring practical SQL examples, explanations, and execution screenshots — officially approved by the university for the <em>Database Systems</em> course.</p>
+  <p>
+    <a href="https://github.com/ahmedaldhmshidev-art/Oracle-SQL-Fundamentals">
+      <img src="https://img.shields.io/badge/View_Oracle_SQL_Fundamentals-181717?style=flat-square&logo=github" alt="View Oracle SQL Fundamentals" />
+    </a>
+  </p>
+</details>
+
+<details>
+  <summary>
+    <img src="https://img.shields.io/badge/DATA_STRUCTURES_%26_ALGORITHMS-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Data Structures & Algorithms" />
+  </summary>
+  <br />
+  <p><strong>Core Focus:</strong> Arrays, linked lists, stacks, queues, trees, searching, sorting, recursion, dynamic programming, and Big-O complexity analysis.</p>
+  <p><strong>Applied Project:</strong> Implemented and analyzed Linear Search, Binary Search, Merge Sort, Recursive Factorial, and the 0/1 Knapsack problem in Kotlin.</p>
+  <p>
+    <a href="https://github.com/ahmedaldhmshidev-art/Academic-Assignments/tree/main/Algorithm-Analysis-Project_%D9%83%D9%88%D8%AA%D9%84%D9%86">
+      <img src="https://img.shields.io/badge/Algorithm_Analysis_(Kotlin)-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Algorithm Analysis" />
+    </a>
+    <a href="https://github.com/ahmedaldhmshidev-art/Academic-Assignments">
+      <img src="https://img.shields.io/badge/All_Academic_Assignments-181717?style=flat-square&logo=github" alt="All Assignments" />
+    </a>
+  </p>
+</details>
+
+<details>
+  <summary>
+    <img src="https://img.shields.io/badge/AI_%26_MACHINE_LEARNING-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="AI & Machine Learning" />
+  </summary>
+  <br />
+  <p><strong>Core Focus:</strong> Neural networks, CNNs, supervised & unsupervised learning, classification, clustering, and association rule mining.</p>
+  <ul>
+    <li><strong>Heart Disease Data Mining (Weka):</strong> Applied preprocessing, classification, clustering, and association rules to medical datasets.</li>
+    <li><strong>Real-Time Object Detection (Python / OpenCV):</strong> Built using SSD MobileNet V3 trained on the COCO dataset.</li>
+  </ul>
+  <p>
+    <a href="https://github.com/ahmedaldhmshidev-art/Heart-Disease-Data-Mining">
+      <img src="https://img.shields.io/badge/Heart_Disease_Mining-0F766E?style=flat-square&logo=github" alt="Heart Disease Data Mining" />
+    </a>
+    <a href="https://github.com/ahmedaldhmshidev-art/ai-object-detection-things">
+      <img src="https://img.shields.io/badge/Object_Detection_(OpenCV)-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="Object Detection" />
+    </a>
+  </p>
+</details>
+
+<details>
+  <summary>
+    <img src="https://img.shields.io/badge/SOFTWARE_ENGINEERING_%26_ARCHITECTURE-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Software Engineering & Architecture" />
+  </summary>
+  <br />
+  <p><strong>Core Focus:</strong> System design, unidirectional data flow (UDF), separation of concerns (UI / Domain / Data layers), MVVM, and maintainable code.</p>
+  <p><strong>Applied Study:</strong> Analyzed Google's open-source <em>Now in Android</em> repository to adopt production-grade architecture patterns in my own Android apps.</p>
+  <p>
+    <a href="https://github.com/android/nowinandroid">
+      <img src="https://img.shields.io/badge/Now_in_Android_Study-3DDC84?style=flat-square&logo=android&logoColor=black" alt="Now in Android" />
+    </a>
+    <a href="https://github.com/ahmedaldhmshidev-art/Academic-Assignments/tree/main/Software-Engineering-Assignments">
+      <img src="https://img.shields.io/badge/SE_Assignments-181717?style=flat-square&logo=github" alt="SE Assignments" />
+    </a>
+  </p>
+</details>
+
+<details>
+  <summary>
+    <img src="https://img.shields.io/badge/COMPILERS_%26_PROGRAMMING_LANGUAGES-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="Compilers & Programming Languages" />
+  </summary>
+  <br />
+  <p><strong>Core Focus:</strong> Lexical analysis (tokenization), problem-solving, OOP, and data analysis across C++, Python, and Dart.</p>
+  <ul>
+    <li><strong>C++ Lexical Analyzers:</strong> Basic and advanced analyzers classifying keywords, identifiers, and operators.</li>
+    <li><strong>Python & Dart:</strong> Assignments covering NumPy, Pandas, Matplotlib, OOP, inheritance, and enums.</li>
+  </ul>
+  <p>
+    <a href="https://github.com/ahmedaldhmshidev-art/Academic-Assignments/tree/main/%D8%A8%D9%86%D8%A7%D8%A1-%D9%85%D8%AA%D8%B1%D8%AC%D9%85%D8%A7%D8%AA-C%2B%2B-Compiler-Projects">
+      <img src="https://img.shields.io/badge/C++_Compilers-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++ Compilers" />
+    </a>
+    <a href="https://github.com/ahmedaldhmshidev-art/Academic-Assignments/tree/main/Python-Course-Assignments">
+      <img src="https://img.shields.io/badge/Python_Assignments-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python Assignments" />
+    </a>
+    <a href="https://github.com/ahmedaldhmshidev-art/Academic-Assignments/tree/main/Dart-Chapter-Assignments">
+      <img src="https://img.shields.io/badge/Dart_Assignments-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart Assignments" />
+    </a>
+  </p>
+</details>
+
+<details>
+  <summary>
+    <img src="https://img.shields.io/badge/DATA_MANAGEMENT_%26_AUTOMATION-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Data Management & Automation" />
+  </summary>
+  <br />
+  <p><strong>Core Focus:</strong> Desktop relational databases, analytical formulas, and VBA workflow automation.</p>
+  <p><strong>Applied Projects:</strong> Built an Employee Management System in Microsoft Access (tables, relationships, forms, reports) alongside practical Excel & VBA automation suites.</p>
+  <p>
+    <a href="https://github.com/ahmedaldhmshidev-art/Access-Employee-Management-System">
+      <img src="https://img.shields.io/badge/Access_Employee_System-A4373A?style=flat-square&logo=microsoftaccess&logoColor=white" alt="Access Project" />
+    </a>
+    <a href="https://github.com/ahmedaldhmshidev-art/Excel-Functions-Practical-Projects">
+      <img src="https://img.shields.io/badge/Excel_Functions-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel Functions" />
+    </a>
+    <a href="https://github.com/ahmedaldhmshidev-art/Excel-VBA-Data-Management">
+      <img src="https://img.shields.io/badge/Excel_VBA-107C41?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel VBA" />
+    </a>
+  </p>
+</details>
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
 ### Android Development
 
@@ -112,7 +238,7 @@ Deployed e-commerce platform refactored for improved security and functionality,
 
 ---
 
-## Technical Skills
+## 🛠️ Technical Skills
 
 | Category | Technologies |
 | :--- | :--- |
@@ -125,7 +251,7 @@ Deployed e-commerce platform refactored for improved security and functionality,
 
 ---
 
-## Currently Exploring
+## 🔭 Currently Exploring
 
 - **Software Engineering & System Design:** Studying production-grade architectures and maintainable design patterns in open-source projects.
 - **Backend & System Integration:** Deepening expertise in REST APIs, authentication flows, and end-to-end mobile-to-backend architecture.
@@ -133,7 +259,7 @@ Deployed e-commerce platform refactored for improved security and functionality,
 
 ---
 
-## GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=ahmedaldhmshidev-art&show_icons=true&hide_border=true&theme=transparent" height="165" alt="GitHub Stats" />
