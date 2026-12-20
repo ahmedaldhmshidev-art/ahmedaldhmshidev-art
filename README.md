@@ -70,10 +70,12 @@ My studies covered algorithms, data structures, databases, and AI. But I learn b
 
 My academic background provided the foundations behind the software I build today. These are the areas I studied and applied through university assignments and practical projects.
 
-<p align="center"><sub>Click a course title to expand its projects and links.</sub></p>
+<table width="100%">
+<tr>
+<td>
 
 <details>
-<summary><img src="https://img.shields.io/badge/Course-Data_Structures_%26_Algorithms-1E3A8A?style=for-the-badge&labelColor=0F172A" alt="Course - Data Structures & Algorithms" /></summary>
+<summary><h3>Data Structures &amp; Algorithms</h3></summary>
 <br/>
 
 > These courses changed how I write code. I studied the building blocks (arrays, linked lists, stacks, queues, trees) and the algorithms that operate on them: searching, sorting, recursion, dynamic programming. Analyzing them with Big-O notation taught me that working code and *good* code are not the same thing.
@@ -82,13 +84,21 @@ My academic background provided the foundations behind the software I build toda
 >
 > Implemented and analyzed Linear Search, Binary Search, Merge Sort, Recursive Factorial, and the 0/1 Knapsack problem, putting time and space complexity theory to the test.
 >
-> [![View Algorithm Analysis Project](https://img.shields.io/badge/View_Algorithm_Analysis_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/Academic-Assignments/tree/main/Algorithm-Analysis-Project_%D9%83%D9%88%D8%AA%D9%84%D9%86)
-> [![All Academic Assignments](https://img.shields.io/badge/All_Academic_Assignments-6D28D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/Academic-Assignments)
+> [![View Algorithm Analysis Project](https://img.shields.io/badge/View_Algorithm_Analysis_Project-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/Academic-Assignments/tree/main/Algorithm-Analysis-Project_%D9%83%D9%88%D8%AA%D9%84%D9%86)
+> [![All Academic Assignments](https://img.shields.io/badge/All_Academic_Assignments-475569?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/Academic-Assignments)
 
 </details>
 
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td>
+
 <details>
-<summary><img src="https://img.shields.io/badge/Course-Artificial_Intelligence_%26_Machine_Learning-1E3A8A?style=for-the-badge&labelColor=0F172A" alt="Course - Artificial Intelligence & Machine Learning" /></summary>
+<summary><h3>Artificial Intelligence &amp; Machine Learning</h3></summary>
 <br/>
 
 > Where algorithms have a definite answer, AI models have probabilities, and learning to work with that uncertainty changed how I approach problems. My studies covered neural networks, CNNs, and both supervised and unsupervised learning, always with the same question: how does a model learn from data, and where does it fail?
@@ -97,19 +107,27 @@ My academic background provided the foundations behind the software I build toda
 >
 > Applied classification, clustering, and association rule mining to medical data. My first experience letting an algorithm find patterns I would have missed manually.
 >
-> [![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/Heart-Disease-Data-Mining)
+> [![View Project](https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/Heart-Disease-Data-Mining)
 >
 >
 > #### Object Detection (Python, OpenCV)
 >
 > Built a real-time detection app using SSD MobileNet V3 with the COCO dataset. The moment CNN theory from lectures became a box drawn around an object on my screen.
 >
-> [![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/ai-object-detection-things)
+> [![View Project](https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/ai-object-detection-things)
 
 </details>
 
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td>
+
 <details>
-<summary><img src="https://img.shields.io/badge/Course-Database_Systems_%26_SQL-1E3A8A?style=for-the-badge&labelColor=0F172A" alt="Course - Database Systems & SQL" /></summary>
+<summary><h3>Database Systems &amp; SQL</h3></summary>
 <br/>
 
 > A database is more than a place to store information. It is about structuring data, defining relationships, and retrieving exactly what a system needs. My studies in relational databases and SQL showed me that most application logic eventually becomes a query.
@@ -124,8 +142,16 @@ My academic background provided the foundations behind the software I build toda
 
 </details>
 
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td>
+
 <details>
-<summary><img src="https://img.shields.io/badge/Course-Data_Management_%26_Office_Automation-1E3A8A?style=for-the-badge&labelColor=0F172A" alt="Course - Data Management & Office Automation" /></summary>
+<summary><h3>Data Management &amp; Office Automation</h3></summary>
 <br/>
 
 > The relational concepts from my SQL studies don't live only in Oracle. Working with Microsoft Access and Excel, I applied the same thinking (tables, relationships, queries) to environments where no server exists. And with VBA, I crossed from writing queries to writing code that runs them.
@@ -146,8 +172,16 @@ My academic background provided the foundations behind the software I build toda
 
 </details>
 
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td>
+
 <details>
-<summary><img src="https://img.shields.io/badge/Course-Software_Engineering_%26_Architecture-1E3A8A?style=for-the-badge&labelColor=0F172A" alt="Course - Software Engineering & Architecture" /></summary>
+<summary><h3>Software Engineering &amp; Architecture</h3></summary>
 <br/>
 
 > Writing code that works is one thing; designing software that stays understandable, maintainable, and extensible is another. My Software Engineering studies covered development principles and system design, but the real shift came from studying how production code is structured.
@@ -156,7 +190,7 @@ My academic background provided the foundations behind the software I build toda
 >
 > I studied Google's open-source Android app to see architecture decisions made by engineers shipping to millions: how UI, domain, and data layers stay separated, and why unidirectional data flow makes state predictable. Reading their code taught me more about MVVM than any diagram.
 >
-> [![Study Now in Android](https://img.shields.io/badge/Study_Now_in_Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/android/nowinandroid)
+> [![Study Now in Android](https://img.shields.io/badge/Study_Now_in_Android-16A34A?style=for-the-badge&logo=android&logoColor=white)](https://github.com/android/nowinandroid)
 >
 >
 > #### Applying Architecture in Android Projects
@@ -171,8 +205,16 @@ My academic background provided the foundations behind the software I build toda
 
 </details>
 
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td>
+
 <details>
-<summary><img src="https://img.shields.io/badge/Course-Programming_Languages_%26_Practical_Projects-1E3A8A?style=for-the-badge&labelColor=0F172A" alt="Course - Programming Languages & Practical Projects" /></summary>
+<summary><h3>Programming Languages &amp; Practical Projects</h3></summary>
 <br/>
 
 > Learning a language is not memorizing syntax. It's using it to solve problems, and occasionally, understanding how languages themselves work.
@@ -199,6 +241,10 @@ My academic background provided the foundations behind the software I build toda
 
 </details>
 
+</td>
+</tr>
+</table>
+
 ---
 
 <h2 align="center">Android Development</h2>
@@ -212,10 +258,12 @@ Android is where the architecture from my Software Engineering studies became re
 
 My work covers the full stack of an app: XML layouts for UI, ViewModels holding state, Room for local persistence, Retrofit consuming REST APIs, and Firebase when the app needs a backend. Kotlin Coroutines and Flow keep asynchronous work off the main thread and the UI responsive.
 
-<p align="center"><sub>Click a project title to expand its details, stack, and links.</sub></p>
+<table width="100%">
+<tr>
+<td>
 
 <details>
-<summary><img src="https://img.shields.io/badge/ChatterFlow-Real--Time_Chat_Application-166534?style=for-the-badge&labelColor=0F172A" alt="ChatterFlow - Real-Time Chat Application" /></summary>
+<summary><h3>ChatterFlow <sub>&nbsp;Real-Time Chat Application</sub></h3></summary>
 <br/>
 
 > A complete messaging app: authentication, real-time conversations, and the small details that make chat feel alive: typing indicators, unread counts, and sent / delivered / seen statuses synced live between users.
@@ -238,13 +286,23 @@ My work covers the full stack of an app: XML layouts for UI, ViewModels holding 
 >
 > <br/>
 >
-> [![View Source Code](https://img.shields.io/badge/View_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/ChatterFlow-Android)
-> [![Download APK](https://img.shields.io/badge/Download_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://drive.google.com/file/d/1ik90zePMXKlf1uyM5PjgALP7ASfoOx0K/view?usp=drivesdk)
+> **Links**
+>
+> [![View Source Code](https://img.shields.io/badge/View_Source_Code-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/ChatterFlow-Android)
+> [![Download APK](https://img.shields.io/badge/Download_APK-16A34A?style=for-the-badge&logo=android&logoColor=white)](https://drive.google.com/file/d/1ik90zePMXKlf1uyM5PjgALP7ASfoOx0K/view?usp=drivesdk)
 
 </details>
 
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td>
+
 <details>
-<summary><img src="https://img.shields.io/badge/News_Explorer-Country--Based_News_App-166534?style=for-the-badge&labelColor=0F172A" alt="News Explorer - Country-Based News App" /></summary>
+<summary><h3>News Explorer <sub>&nbsp;Country-Based News App</sub></h3></summary>
 <br/>
 
 > A country-based news app: browse countries, search by name with reactive queries, and read country-specific news, with offline-first caching so the last fetched data is always available.
@@ -269,12 +327,22 @@ My work covers the full stack of an app: XML layouts for UI, ViewModels holding 
 >
 > <br/>
 >
-> [![View Source Code](https://img.shields.io/badge/View_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/NewsExplorer-Android)
+> **Links**
+>
+> [![View Source Code](https://img.shields.io/badge/View_Source_Code-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/NewsExplorer-Android)
 
 </details>
 
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td>
+
 <details>
-<summary><img src="https://img.shields.io/badge/Translator-Arabic--English_Offline_Translation-166534?style=for-the-badge&labelColor=0F172A" alt="Translator - Arabic-English Offline Translation" /></summary>
+<summary><h3>Translator <sub>&nbsp;Arabic-English Offline Translation</sub></h3></summary>
 <br/>
 
 > An offline-capable translator app with voice support: bidirectional Arabic ↔ English translation powered by on-device machine learning, instant translation as you type, audio playback for both source and translated text, and a local history of everything you've translated.
@@ -297,13 +365,23 @@ My work covers the full stack of an app: XML layouts for UI, ViewModels holding 
 >
 > <br/>
 >
-> [![View Source Code](https://img.shields.io/badge/View_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/Arabic-English-Translator)
-> [![Download APK](https://img.shields.io/badge/Download_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://drive.google.com/file/d/12kUzC9O4liGeoHxT0YaDVuBZ71hjpQTH/view?usp=drivesdk)
+> **Links**
+>
+> [![View Source Code](https://img.shields.io/badge/View_Source_Code-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/Arabic-English-Translator)
+> [![Download APK](https://img.shields.io/badge/Download_APK-16A34A?style=for-the-badge&logo=android&logoColor=white)](https://drive.google.com/file/d/12kUzC9O4liGeoHxT0YaDVuBZ71hjpQTH/view?usp=drivesdk)
 
 </details>
 
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td>
+
 <details>
-<summary><img src="https://img.shields.io/badge/Products_App-Online_%2F_Offline_Product_Catalog-166534?style=for-the-badge&labelColor=0F172A" alt="Products App - Online / Offline Product Catalog" /></summary>
+<summary><h3>Products App <sub>&nbsp;Online / Offline Product Catalog</sub></h3></summary>
 <br/>
 
 > An online/offline products app: fetch products from a REST API, cache them locally with Room, and keep browsing seamlessly whether you're connected or not.
@@ -324,12 +402,22 @@ My work covers the full stack of an app: XML layouts for UI, ViewModels holding 
 >
 > <br/>
 >
-> [![View Source Code](https://img.shields.io/badge/View_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/products-online-offline)
+> **Links**
+>
+> [![View Source Code](https://img.shields.io/badge/View_Source_Code-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/products-online-offline)
 
 </details>
 
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td>
+
 <details>
-<summary><img src="https://img.shields.io/badge/Notes_App-REST_API_CRUD-166534?style=for-the-badge&labelColor=0F172A" alt="Notes App - REST API CRUD" /></summary>
+<summary><h3>Notes App <sub>&nbsp;REST API CRUD</sub></h3></summary>
 <br/>
 
 > A complete CRUD notes app against a remote REST API: the foundation project that came before ChatterFlow, focused on clean network operations and structured async handling.
@@ -348,9 +436,15 @@ My work covers the full stack of an app: XML layouts for UI, ViewModels holding 
 >
 > <br/>
 >
-> [![View Source Code](https://img.shields.io/badge/View_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/Notes-retrofit-crud-app)
+> **Links**
+>
+> [![View Source Code](https://img.shields.io/badge/View_Source_Code-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/Notes-retrofit-crud-app)
 
 </details>
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -363,10 +457,12 @@ My work covers the full stack of an app: XML layouts for UI, ViewModels holding 
 
 Flutter is where I translated the same architectural thinking into a cross-platform world: one codebase, one language, and the same discipline of keeping UI, state, and logic apart. Building with Dart and Material Design, I focus on composing screens from small, reusable widgets and making layouts that adapt instead of break.
 
-<p align="center"><sub>Click a title to expand its details.</sub></p>
+<table width="100%">
+<tr>
+<td>
 
 <details>
-<summary><img src="https://img.shields.io/badge/Mobile_Store_UI-Responsive_E--Commerce_Prototype-0369A1?style=for-the-badge&labelColor=0F172A" alt="Mobile Store UI - Responsive E-Commerce Prototype" /></summary>
+<summary><h3>Mobile Store UI <sub>&nbsp;Responsive E-Commerce Prototype</sub></h3></summary>
 <br/>
 
 > A responsive e-commerce UI prototype for a mobile phone shopping app: authentication screens, a product catalog, a working shopping cart flow, and layouts that adapt to different screen sizes, all in one Flutter codebase.
@@ -385,9 +481,15 @@ Flutter is where I translated the same architectural thinking into a cross-platf
 >
 > <br/>
 >
-> [![View Source Code](https://img.shields.io/badge/View_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/MobileStore-Flutter)
+> **Links**
+>
+> [![View Source Code](https://img.shields.io/badge/View_Source_Code-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/MobileStore-Flutter)
 
 </details>
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -400,10 +502,12 @@ Flutter is where I translated the same architectural thinking into a cross-platf
 
 Web development is where I learned that an application is more than its pages. It's a full system: server-side logic, database operations, authentication, security, and deployment working together behind every click. Building with PHP and MySQL, I focused on understanding how the pieces connect, improving existing code, strengthening security, and shipping something people can actually use.
 
-<p align="center"><sub>Click a title to expand its details.</sub></p>
+<table width="100%">
+<tr>
+<td>
 
 <details>
-<summary><img src="https://img.shields.io/badge/Shopping_Website-PHP_%26_MySQL_E--Commerce-6D28D9?style=for-the-badge&labelColor=0F172A" alt="Shopping Website - PHP & MySQL E-Commerce" /></summary>
+<summary><h3>Shopping Website <sub>&nbsp;PHP &amp; MySQL E-Commerce</sub></h3></summary>
 <br/>
 
 > A PHP and MySQL e-commerce web application, and more than that: taking an existing project, understanding its structure, improving its security and functionality, and deploying it online as a live, working store.
@@ -426,10 +530,16 @@ Web development is where I learned that an application is more than its pages. I
 >
 > <br/>
 >
-> [![View Source Code](https://img.shields.io/badge/View_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/Shopping-Website)
-> [![Live Demo](https://img.shields.io/badge/Live_Demo-16A34A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ahmedshop.infinityfreeapp.com/)
+> **Links**
+>
+> [![View Source Code](https://img.shields.io/badge/View_Source_Code-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/Shopping-Website)
+> [![Live Demo](https://img.shields.io/badge/Live_Demo-EA580C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ahmedshop.infinityfreeapp.com/)
 
 </details>
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -534,10 +644,12 @@ Web development is where I learned that an application is more than its pages. I
 
 I'm expanding my focus beyond building individual applications toward understanding how complete software systems are designed, integrated, and maintained.
 
-<p align="center"><sub>Click a topic to expand.</sub></p>
+<table width="100%">
+<tr>
+<td>
 
 <details>
-<summary><img src="https://img.shields.io/badge/Exploring-Software_Engineering_%26_System_Design-475569?style=for-the-badge&labelColor=0F172A" alt="Exploring - Software Engineering & System Design" /></summary>
+<summary><h3>Software Engineering &amp; System Design</h3></summary>
 <br/>
 
 > - Studying production-grade architectures through open-source projects.
@@ -546,8 +658,16 @@ I'm expanding my focus beyond building individual applications toward understand
 
 </details>
 
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td>
+
 <details>
-<summary><img src="https://img.shields.io/badge/Exploring-Backend_%26_System_Integration-475569?style=for-the-badge&labelColor=0F172A" alt="Exploring - Backend & System Integration" /></summary>
+<summary><h3>Backend &amp; System Integration</h3></summary>
 <br/>
 
 > - Deepening my understanding of REST APIs, networking, authentication, and backend architecture.
@@ -555,8 +675,16 @@ I'm expanding my focus beyond building individual applications toward understand
 
 </details>
 
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td>
+
 <details>
-<summary><img src="https://img.shields.io/badge/Exploring-Artificial_Intelligence_%26_LLMs-475569?style=for-the-badge&labelColor=0F172A" alt="Exploring - Artificial Intelligence & LLMs" /></summary>
+<summary><h3>Artificial Intelligence &amp; LLMs</h3></summary>
 <br/>
 
 > - Exploring Large Language Models (LLMs), AI APIs, and practical AI integration.
@@ -564,6 +692,10 @@ I'm expanding my focus beyond building individual applications toward understand
 > - Exploring how AI can solve real problems beyond simple chatbot applications.
 
 </details>
+
+</td>
+</tr>
+</table>
 
 ---
 
