@@ -1,258 +1,347 @@
-<!DOCTYPE html>
-<html lang="ar" dir="rtl" class="dark">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>أحمد علي الدهمشي | بورتفوليو علوم الحاسوب</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <style>
-    body {
-      font-family: 'IBM Plex Sans Arabic', sans-serif;
-      background-color: #0b1120;
-      color: #e2e8f0;
-      background-image: radial-gradient(rgba(148, 163, 184, 0.12) 1px, transparent 1px);
-      background-size: 24px 24px;
-    }
-    .mono { font-family: 'JetBrains Mono', monospace; }
-    .card {
-      background: rgba(15, 23, 42, 0.85);
-      border: 1px solid #1e293b;
-      border-radius: 16px;
-      transition: border-color .2s ease, transform .2s ease;
-    }
-    .card:hover {
-      border-color: #38bdf8;
-      transform: translateY(-2px);
-    }
-    .chip {
-      background: #1e293b;
-      color: #cbd5e1;
-      border: 1px solid #334155;
-      font-size: 0.75rem;
-      padding: 0.25rem 0.6rem;
-      border-radius: 9999px;
-    }
-  </style>
-</head>
-<body class="antialiased selection:bg-sky-500/30 selection:text-sky-200">
-  <!-- Navbar -->
-  <header class="sticky top-0 z-30 backdrop-blur bg-slate-950/75 border-b border-slate-800/80">
-    <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
-      <a href="#" class="font-bold text-slate-100 tracking-tight">أحمد الدهمشي</a>
-      <nav class="hidden md:flex items-center gap-6 text-sm text-slate-300">
-        <a href="#about" class="hover:text-sky-400">نبذة</a>
-        <a href="#academics" class="hover:text-sky-400">الأسس الأكاديمية</a>
-        <a href="#projects" class="hover:text-sky-400">المشاريع</a>
-        <a href="#skills" class="hover:text-sky-400">المهارات</a>
-        <a href="#exploring" class="hover:text-sky-400">الاهتمامات الحالية</a>
-        <a href="#contact" class="hover:text-sky-400">تواصل</a>
-      </nav>
-      <a href="#contact" class="text-xs sm:text-sm px-3.5 py-2 rounded-lg bg-sky-500/15 text-sky-300 border border-sky-400/30 hover:bg-sky-500/25">
-        تواصل معي
-      </a>
-    </div>
-  </header>
+<!-- ===================== HEADER ===================== -->
+<div align="center">
 
-  <main class="max-w-6xl mx-auto px-5 py-12 space-y-16">
-    <!-- Hero -->
-    <section class="card p-7 sm:p-10">
-      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
-        <div class="space-y-3 max-w-2xl">
-          <div class="inline-flex items-center gap-2 text-xs mono text-emerald-300 bg-emerald-500/10 border border-emerald-500/25 px-3 py-1 rounded-full">
-            <span>B.Sc. Computer Science · 2022–2026</span>
-          </div>
-          <h1 class="text-3xl sm:text-4xl font-bold text-white">أحمد علي الدهمشي</h1>
-          <p class="text-slate-300 text-sm sm:text-base">
-            كلية الهندسة · جامعة عمران · اليمن — مطور يجمع بين هندسة تطبيقات Android (MVVM)، تطوير الويب (PHP/MySQL)، والأسس المتينة في الخوارزميات وقواعد البيانات.
-          </p>
-        </div>
-        <div class="flex flex-wrap gap-3">
-          <a href="#projects" class="px-5 py-2.5 rounded-xl bg-sky-500 text-slate-950 font-semibold text-sm hover:bg-sky-400">استعراض المشاريع</a>
-          <a href="#skills" class="px-5 py-2.5 rounded-xl bg-slate-800 text-slate-200 border border-slate-700 text-sm hover:border-slate-500">المهارات التقنية</a>
-        </div>
-      </div>
-    </section>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:7C3AED&height=200&section=header&text=Ahmed%20Ali%20Aldhmshi&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Mobile%20%C2%B7%20Web%20%C2%B7%20Software%20Engineering&descAlignY=58&descSize=18" alt="header" />
 
-    <!-- About -->
-    <section id="about" class="space-y-5">
-      <h2 class="text-2xl font-bold text-white">نبذة عني</h2>
-      <div class="card p-6 space-y-5">
-        <p class="text-slate-300 leading-relaxed">
-          أعمل عبر طبقات النظام المختلفة من الواجهة إلى قاعدة البيانات. في أندرويد أبني تطبيقات بمعمارية MVVM وRoom وRetrofit وFirebase، وفي الويب أطور أنظمة PHP وMySQL مع المصادقة وإدارة الجلسات ولوحات التحكم. أتعلم بالتطبيق العملي؛ فتجربة اكتشاف الحرائق بالصور وCNN رسّخت لدي الفجوة الحقيقية بين الفهم النظري وتشغيل النظام.
-        </p>
-        <div class="grid sm:grid-cols-3 gap-4 pt-2">
-          <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800">
-            <div class="text-sky-400 font-semibold text-sm">Android Architecture</div>
-            <div class="text-xs text-slate-400 mt-1">MVVM · Coroutines & Flow · Room · Retrofit</div>
-          </div>
-          <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800">
-            <div class="text-sky-400 font-semibold text-sm">Web & Databases</div>
-            <div class="text-xs text-slate-400 mt-1">PHP · MySQL · Oracle SQL · Prepared Statements</div>
-          </div>
-          <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800">
-            <div class="text-sky-400 font-semibold text-sm">Applied AI</div>
-            <div class="text-xs text-slate-400 mt-1">OpenCV · SSD MobileNet V3 · ML Kit · Weka</div>
-          </div>
-        </div>
-      </div>
-    </section>
+<a href="https://github.com/ahmedaldhmshidev-art">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2563EB&center=true&vCenter=true&width=620&lines=Android+Developer+(Kotlin+%C2%B7+MVVM+%C2%B7+Room+%C2%B7+Retrofit);Flutter+%26+PHP%2FMySQL+Developer;B.Sc.+Computer+Science+Graduate+%7C+2026" alt="Typing SVG" />
+</a>
 
-    <!-- Academic Foundations -->
-    <section id="academics" class="space-y-5">
-      <h2 class="text-2xl font-bold text-white">الأسس الأكاديمية</h2>
-      <div class="grid md:grid-cols-2 gap-5">
-        <article class="card p-6 space-y-2">
-          <h3 class="text-lg font-semibold text-white">الخوارزميات وهياكل البيانات</h3>
-          <p class="text-sm text-slate-300">تحليل التعقيد الزمني والمكاني (Big-O) وتطبيق البحث الخطي والثنائي، Merge Sort، العودية، و0/1 Knapsack بلغة Kotlin.</p>
-        </article>
-        <article class="card p-6 space-y-2">
-          <h3 class="text-lg font-semibold text-white">الذكاء الاصطناعي وتعلم الآلة</h3>
-          <p class="text-sm text-slate-300">تنقيب بيانات أمراض القلب في Weka، وكشف الكائنات في الزمن الحقيقي عبر Python وOpenCV وSSD MobileNet V3 (COCO).</p>
-        </article>
-        <article class="card p-6 space-y-2">
-          <div class="flex items-center justify-between gap-2">
-            <h3 class="text-lg font-semibold text-white">قواعد البيانات وOracle SQL</h3>
-            <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">مرجع علمي معتمد</span>
-          </div>
-          <p class="text-sm text-slate-300">مرجع موثق بالاستعلامات والربط والتجميع ولقطات التنفيذ، اعتمدته الجامعة كمرجع علمي لمقرر قواعد البيانات.</p>
-        </article>
-        <article class="card p-6 space-y-2">
-          <h3 class="text-lg font-semibold text-white">هندسة البرمجيات وإدارة البيانات</h3>
-          <p class="text-sm text-slate-300">دراسة Now in Android لفصل الطبقات وتدفق البيانات، إلى جانب أنظمة Access وVBA لأتمتة المكاتب ومحلل معجمي بلغة C++.</p>
-        </article>
-      </div>
-    </section>
+<br/>
 
-    <!-- Projects -->
-    <section id="projects" class="space-y-5">
-      <div class="flex flex-wrap items-center justify-between gap-3">
-        <h2 class="text-2xl font-bold text-white">المشاريع</h2>
-        <div class="flex gap-2 text-xs">
-          <span class="chip text-sky-300 border-sky-500/40">Android (5)</span>
-          <span class="chip">Flutter (1)</span>
-          <span class="chip">Web (1)</span>
-        </div>
-      </div>
-      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
-        <article class="card p-5 flex flex-col justify-between gap-4">
-          <div class="space-y-2">
-            <h3 class="font-semibold text-white">ChatterFlow</h3>
-            <p class="text-xs text-slate-300 leading-relaxed">تطبيق محادثة فورية بمعمارية MVVM وFirestore وDataStore مع حالات القراءة، الكتابة، ودعم العربية والإنجليزية والوضعين الداكن والفاتح.</p>
-          </div>
-          <div class="flex flex-wrap gap-1.5">
-            <span class="chip">Kotlin</span><span class="chip">MVVM</span><span class="chip">Firestore</span>
-          </div>
-        </article>
+**B.Sc. Computer Science** · Faculty of Engineering · Amran University · Yemen · 2022–2026
 
-        <article class="card p-5 flex flex-col justify-between gap-4">
-          <div class="space-y-2">
-            <h3 class="font-semibold text-white">News Explorer</h3>
-            <p class="text-xs text-slate-300 leading-relaxed">تطبيق أخبار حسب الدولة مع بحث تفاعلي (debounce/flatMapLatest)، تخزين مؤقت Offline-first عبر Room، وحالات واجهة منظمة.</p>
-          </div>
-          <div class="flex flex-wrap gap-1.5">
-            <span class="chip">Flow</span><span class="chip">Room</span><span class="chip">REST API</span>
-          </div>
-        </article>
+<br/>
 
-        <article class="card p-5 flex flex-col justify-between gap-4">
-          <div class="space-y-2">
-            <h3 class="font-semibold text-white">Arabic-English Translator</h3>
-            <p class="text-xs text-slate-300 leading-relaxed">مترجم ثنائي الاتجاه يعمل دون إنترنت عبر Google ML Kit مع نطق صوتي وسجل محلي للترجمات.</p>
-          </div>
-          <div class="flex flex-wrap gap-1.5">
-            <span class="chip">ML Kit</span><span class="chip">TTS</span><span class="chip">Room</span>
-          </div>
-        </article>
+<a href="https://www.linkedin.com/in/ahmed-ali-aldhmshi-603889406"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:ahmed.aldhmshi.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://wa.me/967771091519"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 
-        <article class="card p-5 flex flex-col justify-between gap-4">
-          <div class="space-y-2">
-            <h3 class="font-semibold text-white">Products & Notes Apps</h3>
-            <p class="text-xs text-slate-300 leading-relaxed">تطبيق منتجات بمزامنة يدوية ودعم أوفلاين، وتطبيق ملاحظات CRUD كامل مع غلاف Result وإدارة أخطاء نظيفة.</p>
-          </div>
-          <div class="flex flex-wrap gap-1.5">
-            <span class="chip">Retrofit</span><span class="chip">Room</span><span class="chip">MVVM</span>
-          </div>
-        </article>
+<br/><br/>
 
-        <article class="card p-5 flex flex-col justify-between gap-4">
-          <div class="space-y-2">
-            <h3 class="font-semibold text-white">Mobile Store UI (Flutter)</h3>
-            <p class="text-xs text-slate-300 leading-relaxed">نموذج متجر إلكتروني متجاوب بـ Dart وMaterial Design يشمل المصادقة، الكتالوج، سلة التسوق، وتأكيد الشراء.</p>
-          </div>
-          <div class="flex flex-wrap gap-1.5">
-            <span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip">Responsive UI</span>
-          </div>
-        </article>
+[**About**](#-about-me) ·
+[**Projects**](#-featured-projects) ·
+[**Skills**](#-technical-skills) ·
+[**Academic Work**](#-academic-foundations) ·
+[**Exploring**](#-currently-exploring) ·
+[**Contact**](#-contact)
 
-        <article class="card p-5 flex flex-col justify-between gap-4">
-          <div class="space-y-2">
-            <h3 class="font-semibold text-white">Shopping Website (Web)</h3>
-            <p class="text-xs text-slate-300 leading-relaxed">متجر PHP وMySQL منشور مع لوحة تحكم، استعلامات محضّرة، password_hash، وتجديد معرف الجلسة بعد الدخول.</p>
-          </div>
-          <div class="flex flex-wrap gap-1.5">
-            <span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">Security</span>
-          </div>
-        </article>
-      </div>
-    </section>
+</div>
 
-    <!-- Skills -->
-    <section id="skills" class="space-y-5">
-      <h2 class="text-2xl font-bold text-white">المهارات التقنية</h2>
-      <div class="card p-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        <div>
-          <h3 class="text-sm font-semibold text-sky-400 mb-2">Mobile</h3>
-          <div class="flex flex-wrap gap-1.5">
-            <span class="chip">Kotlin</span><span class="chip">Android SDK</span><span class="chip">Hilt</span><span class="chip">Flutter</span>
-          </div>
-        </div>
-        <div>
-          <h3 class="text-sm font-semibold text-sky-400 mb-2">Web & Databases</h3>
-          <div class="flex flex-wrap gap-1.5">
-            <span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">Oracle SQL</span><span class="chip">SQLite</span>
-          </div>
-        </div>
-        <div>
-          <h3 class="text-sm font-semibold text-sky-400 mb-2">AI & Tools</h3>
-          <div class="flex flex-wrap gap-1.5">
-            <span class="chip">OpenCV</span><span class="chip">Pandas</span><span class="chip">Git</span><span class="chip">Linux</span>
-          </div>
-        </div>
-      </div>
-    </section>
+---
 
-    <!-- Exploring -->
-    <section id="exploring" class="space-y-5">
-      <h2 class="text-2xl font-bold text-white">الاهتمامات الحالية</h2>
-      <div class="grid md:grid-cols-3 gap-5">
-        <div class="card p-5">
-          <h3 class="font-semibold text-white">System Design</h3>
-          <p class="text-xs text-slate-400 mt-1.5">معماريات الإنتاج، أنماط التصميم، وتكامل المكونات.</p>
-        </div>
-        <div class="card p-5">
-          <h3 class="font-semibold text-white">Backend Integration</h3>
-          <p class="text-xs text-slate-400 mt-1.5">REST APIs، المصادقة، وربط التطبيقات بالخوادم.</p>
-        </div>
-        <div class="card p-5">
-          <h3 class="font-semibold text-white">LLMs & RAG</h3>
-          <p class="text-xs text-slate-400 mt-1.5">واجهات الذكاء الاصطناعي، التضمينات، والبحث الدلالي.</p>
-        </div>
-      </div>
-    </section>
-  </main>
+## 👋 About Me
 
-  <!-- Contact -->
-  <footer id="contact" class="border-t border-slate-800/80 py-8">
-    <div class="max-w-6xl mx-auto px-5 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-400">
-      <span>منفتح على فرص التعلّم والتعاون وبناء الأنظمة.</span>
-      <div class="flex items-center gap-5 text-slate-300">
-        <a href="#" class="hover:text-sky-400">GitHub</a>
-        <a href="#" class="hover:text-sky-400">LinkedIn</a>
-        <a href="#" class="hover:text-sky-400">Email</a>
-      </div>
-    </div>
-  </footer>
-</body>
-</html>
+I work across the stack — from the interface the user sees to the database behind it.
+
+- 📱 **Android** — apps built with MVVM, Room, Retrofit, Coroutines/Flow, Hilt and Firebase
+- 🌐 **Web** — database-driven sites with PHP & MySQL: authentication, sessions, admin panels
+- 🧠 **Studies** — algorithms, data structures, databases, and AI
+
+I learn by building. A computer-vision project on image-based fire detection taught me more about CNNs than the lectures did — and that gap between *knowing a concept* and *making it run* is where I do my best work.
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it demonstrates | Stack | Links |
+|:--|:--|:--|:--|
+| 💬 **ChatterFlow** | Real-time chat: typing indicators, unread counts, sent / delivered / seen | Kotlin · Firestore · MVVM · Use Cases | [Code](https://github.com/ahmedaldhmshidev-art/ChatterFlow-Android) · [APK](https://drive.google.com/file/d/1ik90zePMXKlf1uyM5PjgALP7ASfoOx0K/view?usp=drivesdk) |
+| 📰 **News Explorer** | Offline-first caching, reactive search, clean DTO → Entity → Domain mapping | Kotlin · Retrofit · Room · Hilt · Flow | [Code](https://github.com/ahmedaldhmshidev-art/NewsExplorer-Android) |
+| 🌍 **Arabic–English Translator** | On-device ML translation that works offline, TTS, local history | Kotlin · ML Kit · Room · DataStore | [Code](https://github.com/ahmedaldhmshidev-art/Arabic-English-Translator) · [APK](https://drive.google.com/file/d/12kUzC9O4liGeoHxT0YaDVuBZ71hjpQTH/view?usp=drivesdk) |
+| 🛒 **Shopping Website** | Secured & deployed PHP/MySQL store with admin dashboard | PHP · MySQL · Bootstrap | [Code](https://github.com/ahmedaldhmshidev-art/Shopping-Website) · [Live Demo](https://ahmedshop.infinityfreeapp.com/) |
+
+<details>
+<summary><b>📱 More Android & Flutter projects</b></summary>
+<br/>
+
+| Project | Description | Links |
+|:--|:--|:--|
+| 🛍️ **Products App** | Online/offline product list with Room cache, details screen, manual refresh | [Code](https://github.com/ahmedaldhmshidev-art/products-online-offline) |
+| 📝 **Notes App** | Full CRUD over a REST API with a `Result` wrapper and MVVM state separation | [Code](https://github.com/ahmedaldhmshidev-art/Notes-retrofit-crud-app) |
+| 📲 **Mobile Store UI** (Flutter) | Responsive e-commerce prototype: auth, catalog, cart, purchase confirmation | [Code](https://github.com/ahmedaldhmshidev-art/MobileStore-Flutter) |
+
+</details>
+
+---
+
+### 💬 ChatterFlow — Real-Time Chat Application
+
+A complete messaging app: authentication, live conversations, and the small details that make chat feel alive.
+
+- Real-time messaging with live status indicators and typing awareness
+- Account management: registration, profile updates, password changes
+- Arabic & English support with light and dark themes
+- MVVM with Repository and Use Cases — Firestore for the real-time layer, DataStore for local preferences
+
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+<img src="https://img.shields.io/badge/XML-E34F26?style=flat-square" />
+<img src="https://img.shields.io/badge/Firebase_Auth-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
+<img src="https://img.shields.io/badge/Cloud_Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
+<img src="https://img.shields.io/badge/MVVM-2563EB?style=flat-square" />
+<img src="https://img.shields.io/badge/Coroutines-7F52FF?style=flat-square" />
+<img src="https://img.shields.io/badge/DataStore-4285F4?style=flat-square" />
+<img src="https://img.shields.io/badge/Material_3-6750A4?style=flat-square" />
+
+[![Source](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/ChatterFlow-Android)
+[![APK](https://img.shields.io/badge/Download_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://drive.google.com/file/d/1ik90zePMXKlf1uyM5PjgALP7ASfoOx0K/view?usp=drivesdk)
+
+---
+
+### 📰 News Explorer
+
+A country-based news app: browse countries, search with reactive queries, and read country-specific news — with offline-first caching so the last fetched data is always available.
+
+- Countries and news via REST Countries API + Currents API
+- Reactive search using `debounce`, `distinctUntilChanged`, and `flatMapLatest`
+- Offline-first: Room cache loads before/alongside remote fetches
+- Clean mapping between DTOs, Room entities, and domain models
+- Structured UI states — Loading, Success, Empty, Error — with error normalization and retry
+
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+<img src="https://img.shields.io/badge/XML-E34F26?style=flat-square" />
+<img src="https://img.shields.io/badge/Retrofit-48B983?style=flat-square" />
+<img src="https://img.shields.io/badge/Room-4285F4?style=flat-square" />
+<img src="https://img.shields.io/badge/Hilt-34A853?style=flat-square" />
+<img src="https://img.shields.io/badge/MVVM-2563EB?style=flat-square" />
+<img src="https://img.shields.io/badge/Coroutines-7F52FF?style=flat-square" />
+<img src="https://img.shields.io/badge/Flow-009688?style=flat-square" />
+<img src="https://img.shields.io/badge/Glide-00AEEF?style=flat-square" />
+
+[![Source](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/NewsExplorer-Android)
+
+---
+
+### 🌍 Arabic–English Translator
+
+An offline-capable translator with voice support: bidirectional Arabic ↔ English translation powered by on-device machine learning.
+
+- On-device translation with Google ML Kit — works offline once language models are downloaded
+- Real-time translation with debounced input
+- Text-to-Speech playback for source and translated text
+- Local history: browse, review, and delete past translations
+- MVVM with Repository — Room for history, DataStore for language preferences
+
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+<img src="https://img.shields.io/badge/XML-E34F26?style=flat-square" />
+<img src="https://img.shields.io/badge/Google_ML_Kit-4285F4?style=flat-square&logo=google&logoColor=white" />
+<img src="https://img.shields.io/badge/Text_to_Speech-00897B?style=flat-square" />
+<img src="https://img.shields.io/badge/Room-4285F4?style=flat-square" />
+<img src="https://img.shields.io/badge/DataStore-4285F4?style=flat-square" />
+<img src="https://img.shields.io/badge/MVVM-2563EB?style=flat-square" />
+
+[![Source](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/Arabic-English-Translator)
+[![APK](https://img.shields.io/badge/Download_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://drive.google.com/file/d/12kUzC9O4liGeoHxT0YaDVuBZ71hjpQTH/view?usp=drivesdk)
+
+---
+
+### 🛒 Shopping Website — PHP & MySQL
+
+Not just a store: I took an existing project, understood its structure, improved its security and functionality, and deployed it online as a live, working application.
+
+- Full customer flow: registration, login, browsing, cart, checkout
+- Admin dashboard: add, edit, and delete products
+- Security improvements: prepared statements, `password_hash()` / `password_verify()`, session ID regeneration after login, input validation
+- Session-based authentication separating administrator and customer access
+- Deployed online with demo accounts
+
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQLi-4479A1?style=flat-square" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
+<img src="https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white" />
+
+[![Source](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/Shopping-Website)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-16A34A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ahmedshop.infinityfreeapp.com/)
+
+---
+
+## 🛠️ Technical Skills
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Languages**
+
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" />
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" />
+
+**Mobile**
+
+- Android SDK · XML · Jetpack
+- Flutter · Material Design
+- MVVM · Repository · Use Cases
+- Coroutines · Flow · StateFlow · SharedFlow
+- Room · Retrofit · Firebase · DataStore
+- Hilt · Navigation Component
+
+</td>
+<td width="50%" valign="top">
+
+**Web**
+
+- PHP · MySQL · MySQLi
+- HTML5 · CSS3 · Bootstrap
+- Sessions · Authentication · CRUD
+
+**Databases**
+
+- Oracle SQL · MySQL · SQLite
+- Database Design · Relational Modeling
+
+**AI & Data**
+
+- OpenCV · Google ML Kit
+- NumPy · Pandas · Matplotlib
+- Weka · ML Fundamentals
+
+**Tools**
+
+- Git · GitHub
+- Android Studio · VS Code · IntelliJ IDEA · PyCharm
+- Linux · Windows
+- WampServer · Apache · phpMyAdmin
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🎓 Academic Foundations
+
+My studies gave me the foundations behind the software I build. Each area below includes the projects where I applied it.
+
+<details>
+<summary><b>🧮 Data Structures & Algorithms</b></summary>
+<br/>
+
+Arrays, linked lists, stacks, queues, trees — and the algorithms that operate on them: searching, sorting, recursion, dynamic programming. Big-O analysis taught me that working code and *good* code are not the same thing.
+
+**Algorithm Analysis (Kotlin)** — Linear Search, Binary Search, Merge Sort, Recursive Factorial, and 0/1 Knapsack, analyzed for time and space complexity.
+
+[![Project](https://img.shields.io/badge/Algorithm_Analysis_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/Academic-Assignments/tree/main/Algorithm-Analysis-Project_%D9%83%D9%88%D8%AA%D9%84%D9%86)
+[![All](https://img.shields.io/badge/All_Academic_Assignments-6D28D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/Academic-Assignments)
+
+</details>
+
+<details>
+<summary><b>🤖 Artificial Intelligence & Machine Learning</b></summary>
+<br/>
+
+Neural networks, CNNs, supervised and unsupervised learning — always with the same question: how does a model learn from data, and where does it fail?
+
+**Heart Disease Data Mining (Weka)** — classification, clustering, and association rule mining on medical data.
+[![Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/Heart-Disease-Data-Mining)
+
+**Object Detection (Python, OpenCV)** — real-time detection with SSD MobileNet V3 on the COCO dataset.
+[![Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/ai-object-detection-things)
+
+</details>
+
+<details>
+<summary><b>🗄️ Database Systems & SQL</b></summary>
+<br/>
+
+Relational design, joins, aggregations, and subqueries on Oracle SQL — treating SQL as the language applications speak to their data.
+
+**Oracle SQL Fundamentals** — a documented walkthrough with examples, explanations, and execution screenshots, reviewed and approved by the university as an official scientific reference for the Database Systems course.
+
+[![Project](https://img.shields.io/badge/View_Oracle_SQL_Fundamentals-DC2626?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/Oracle-SQL-Fundamentals)
+
+</details>
+
+<details>
+<summary><b>📊 Data Management & Office Automation</b></summary>
+<br/>
+
+The same relational thinking applied to Microsoft Access and Excel — and with VBA, from writing queries to writing code that runs them.
+
+**Employee Management System (Access)** — tables, relationships, data-entry forms, and reports.
+[![Project](https://img.shields.io/badge/View_Project-217346?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/Access-Employee-Management-System)
+
+**Excel Functions & VBA** — organizing and analyzing data with functions, then automating management tasks with VBA.
+[![Excel](https://img.shields.io/badge/Excel_Functions-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)](https://github.com/ahmedaldhmshidev-art/Excel-Functions-Practical-Projects)
+[![VBA](https://img.shields.io/badge/Excel_VBA-166534?style=for-the-badge&logo=microsoftexcel&logoColor=white)](https://github.com/ahmedaldhmshidev-art/Excel-VBA-Data-Management)
+
+</details>
+
+<details>
+<summary><b>🏗️ Software Engineering & Architecture</b></summary>
+<br/>
+
+Designing software that stays understandable, maintainable, and extensible.
+
+**Architecture study — Now in Android (Google, open source):** how UI, domain, and data layers stay separated, and why unidirectional data flow makes state predictable.
+[![Study](https://img.shields.io/badge/Study_Now_in_Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/android/nowinandroid)
+
+**Applied in my own apps:** ViewModels holding UI state, Repositories as the single source of truth, Use Cases isolating business logic.
+
+**SE course assignments:**
+[![Assignments](https://img.shields.io/badge/View_Assignments-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaldhmshidev-art/Academic-Assignments/tree/main/Software-Engineering-Assignments)
+
+</details>
+
+<details>
+<summary><b>💻 Programming Languages & Practical Projects</b></summary>
+<br/>
+
+**C++ Lexical Analyzers** — a basic and an advanced version that tokenize source code, classifying keywords, identifiers, and operators.
+[![C++](https://img.shields.io/badge/C++_Compiler_Projects-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://github.com/ahmedaldhmshidev-art/Academic-Assignments/tree/main/%D8%A8%D9%86%D8%A7%D8%A1-%D9%85%D8%AA%D8%B1%D8%AC%D9%85%D8%A7%D8%AA-C%2B%2B-Compiler-Projects)
+
+**Python** — problem-solving, text processing, and data analysis with NumPy, Pandas, Matplotlib.
+[![Python](https://img.shields.io/badge/Python_Assignments-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/ahmedaldhmshidev-art/Academic-Assignments/tree/main/Python-Course-Assignments)
+
+**Dart** — functions, control flow, and OOP (classes, inheritance, enums): the groundwork for Flutter.
+[![Dart](https://img.shields.io/badge/Dart_Assignments-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://github.com/ahmedaldhmshidev-art/Academic-Assignments/tree/main/Dart-Chapter-Assignments)
+
+</details>
+
+---
+
+## 🔭 Currently Exploring
+
+I'm moving from building individual applications toward understanding how complete software systems are designed, integrated, and maintained.
+
+| 🏗️ Software Engineering & System Design | 🔌 Backend & Integration | 🧠 AI & LLMs |
+|:--|:--|:--|
+| Production-grade architectures through open-source projects | REST APIs, networking, authentication, backend architecture | LLMs, AI APIs, practical integration |
+| Design patterns and maintainable code | How mobile apps, backend services, and databases form one system | RAG, embeddings, semantic search |
+| How components communicate | | AI that solves real problems beyond simple chatbots |
+
+---
+
+## 📈 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=ahmedaldhmshidev-art&show_icons=true&hide_border=true&theme=transparent" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedaldhmshidev-art&layout=compact&hide_border=true&theme=transparent" height="165" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=ahmedaldhmshidev-art&hide_border=true&theme=transparent" alt="GitHub streak" />
+
+</div>
+
+---
+
+## 📬 Contact
+
+<div align="center">
+
+I'm open to learning opportunities, collaboration, and connecting with developers.
+
+<a href="mailto:ahmed.aldhmshi.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/ahmed-ali-aldhmshi-603889406"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://wa.me/967771091519"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:2563EB&height=100&section=footer" alt="footer" />
+
+</div>
