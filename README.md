@@ -1,279 +1,368 @@
-<div align="center">
+<h1 align="center">Ahmed Ali Aldhmshi</h1>
 
-<!-- Header -->
-# Ahmed Ali Aldhmshi
+<p align="center">
+  B.Sc. Computer Science graduate from the Faculty of Engineering at Amran University (2022–2026), Yemen.
+</p>
 
-**Computer Science Graduate · Android & Full-Stack Developer**  
-B.Sc. in Computer Science — Faculty of Engineering, Amran University (2022–2026), Yemen
-
-<!-- Contact Badges -->
-<p>
+<p align="center">
   <a href="https://www.linkedin.com/in/ahmed-ali-aldhmshi-603889406">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/ahmedaldhmshidev-art">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
   </a>
   <a href="mailto:ahmed.aldhmshi.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" />
   </a>
   <a href="https://wa.me/967771091519">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat&logo=whatsapp&logoColor=white" />
   </a>
 </p>
-
-<!-- Navigation Bar -->
-<p>
-  <a href="#-about-me">
-    <img src="https://img.shields.io/badge/About_Me-1E293B?style=flat-square" alt="About Me" />
-  </a>
-  <a href="#-academic-foundations">
-    <img src="https://img.shields.io/badge/Academic_Foundations-0F766E?style=flat-square" alt="Academic Foundations" />
-  </a>
-  <a href="#-featured-projects">
-    <img src="https://img.shields.io/badge/Projects-4F46E5?style=flat-square" alt="Projects" />
-  </a>
-  <a href="#-technical-skills">
-    <img src="https://img.shields.io/badge/Skills-D97706?style=flat-square" alt="Skills" />
-  </a>
-  <a href="#-github-analytics">
-    <img src="https://img.shields.io/badge/Analytics-334155?style=flat-square" alt="Analytics" />
-  </a>
-</p>
-
-</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-Software developer focused on building complete, maintainable systems — from clean mobile and web interfaces to the databases and APIs behind them.
+I work across the stack — from the interface the user sees to the database behind it.
 
-- **Android:** Production-oriented apps using Kotlin, MVVM, Clean Layering, Room, Retrofit, Coroutines/Flow, Hilt, and Firebase.
-- **Cross-Platform & Web:** Responsive UIs with Flutter/Dart and secure, database-driven web apps with PHP & MySQL.
-- **Engineering Mindset:** I bridge academic theory (algorithms, databases, AI, software architecture) with hands-on implementation.
+On **Android**, I've shipped apps with MVVM architecture, Room for local persistence, Retrofit for API integration, and Firebase services.
+
+On the **web**, I've built database-driven websites with PHP and MySQL — including user authentication, session management, and admin panels.
+
+My studies covered algorithms, data structures, databases, and AI. But I learn by building: a computer vision project on image-based fire detection taught me more about CNNs than the lectures did. That gap — between knowing a concept and making it run — is where I do my best work.
 
 ---
 
 ## 🎓 Academic Foundations
 
-> **Highlight:** My **Oracle SQL Fundamentals** documentation was reviewed and officially approved by the Faculty of Engineering at Amran University as a scientific reference for the *Database Systems* course.
+My academic background provided the foundations behind the software I build today. These are the areas I studied, explored, and applied through university assignments and practical projects.
 
-*(Click any card below to expand details and project links)*
+<details>
+<summary><strong>📊 Data Structures & Algorithms</strong></summary>
 
-<details open>
-  <summary>
-    <img src="https://img.shields.io/badge/DATABASE_SYSTEMS_%26_SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Database Systems & SQL" />
-    <img src="https://img.shields.io/badge/University_Approved-16A34A?style=flat-square" alt="University Approved" />
-  </summary>
-  <br />
-  <p><strong>Core Focus:</strong> Relational modeling, normalization, complex joins, aggregations, subqueries, and Oracle SQL.</p>
-  <p><strong>Applied Highlight:</strong> A documented walkthrough featuring practical SQL examples, explanations, and execution screenshots — officially approved by the university for the <em>Database Systems</em> course.</p>
-  <p>
-    <a href="https://github.com/ahmedaldhmshidev-art/Oracle-SQL-Fundamentals">
-      <img src="https://img.shields.io/badge/View_Oracle_SQL_Fundamentals-181717?style=flat-square&logo=github" alt="View Oracle SQL Fundamentals" />
-    </a>
-  </p>
+These courses changed how I write code. I studied the building blocks — arrays, linked lists, stacks, queues, trees — and the algorithms that operate on them: searching, sorting, recursion, dynamic programming. Analyzing them with Big-O notation taught me that working code and *good* code are not the same thing.
+
+### 🧪 Academic Project — Algorithm Analysis (Kotlin)
+
+Implemented and analyzed Linear Search, Binary Search, Merge Sort, Recursive Factorial, and the 0/1 Knapsack problem — putting the time and space complexity theory to the test.
+
+[📂 View Algorithm Analysis Project](https://github.com/ahmedaldhmshidev-art/Academic-Assignments/tree/main/Algorithm-Analysis-Project_%D9%83%D9%88%D8%AA%D9%84%D9%86)
+
+[📚 View All Academic Assignments](https://github.com/ahmedaldhmshidev-art/Academic-Assignments)
+
 </details>
 
 <details>
-  <summary>
-    <img src="https://img.shields.io/badge/DATA_STRUCTURES_%26_ALGORITHMS-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Data Structures & Algorithms" />
-  </summary>
-  <br />
-  <p><strong>Core Focus:</strong> Arrays, linked lists, stacks, queues, trees, searching, sorting, recursion, dynamic programming, and Big-O complexity analysis.</p>
-  <p><strong>Applied Project:</strong> Implemented and analyzed Linear Search, Binary Search, Merge Sort, Recursive Factorial, and the 0/1 Knapsack problem in Kotlin.</p>
-  <p>
-    <a href="https://github.com/ahmedaldhmshidev-art/Academic-Assignments/tree/main/Algorithm-Analysis-Project_%D9%83%D9%88%D8%AA%D9%84%D9%86">
-      <img src="https://img.shields.io/badge/Algorithm_Analysis_(Kotlin)-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Algorithm Analysis" />
-    </a>
-    <a href="https://github.com/ahmedaldhmshidev-art/Academic-Assignments">
-      <img src="https://img.shields.io/badge/All_Academic_Assignments-181717?style=flat-square&logo=github" alt="All Assignments" />
-    </a>
-  </p>
+<summary><strong>🤖 Artificial Intelligence & Machine Learning</strong></summary>
+
+Where algorithms have a definite answer, AI models have probabilities — and learning to work with that uncertainty changed how I approach problems. My studies covered neural networks, CNNs, and both supervised and unsupervised learning, always with the same question: how does a model learn from data, and where does it fail?
+
+### 🔬 Heart Disease Data Mining — Weka
+
+Applied classification, clustering, and association rule mining to medical data — my first experience letting an algorithm find patterns I would have missed manually.
+
+[📂 View Project](https://github.com/ahmedaldhmshidev-art/Heart-Disease-Data-Mining)
+
+### 🖼️ Object Detection — Python, OpenCV
+
+Built a real-time detection app using SSD MobileNet V3 trained on the COCO dataset — the moment CNN theory from lectures became a box drawn around an object on my screen.
+
+[📂 View Project](https://github.com/ahmedaldhmshidev-art/ai-object-detection-things)
+
 </details>
 
 <details>
-  <summary>
-    <img src="https://img.shields.io/badge/AI_%26_MACHINE_LEARNING-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="AI & Machine Learning" />
-  </summary>
-  <br />
-  <p><strong>Core Focus:</strong> Neural networks, CNNs, supervised & unsupervised learning, classification, clustering, and association rule mining.</p>
-  <ul>
-    <li><strong>Heart Disease Data Mining (Weka):</strong> Applied preprocessing, classification, clustering, and association rules to medical datasets.</li>
-    <li><strong>Real-Time Object Detection (Python / OpenCV):</strong> Built using SSD MobileNet V3 trained on the COCO dataset.</li>
-  </ul>
-  <p>
-    <a href="https://github.com/ahmedaldhmshidev-art/Heart-Disease-Data-Mining">
-      <img src="https://img.shields.io/badge/Heart_Disease_Mining-0F766E?style=flat-square&logo=github" alt="Heart Disease Data Mining" />
-    </a>
-    <a href="https://github.com/ahmedaldhmshidev-art/ai-object-detection-things">
-      <img src="https://img.shields.io/badge/Object_Detection_(OpenCV)-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="Object Detection" />
-    </a>
-  </p>
+<summary><strong>🗄️ Database Systems & SQL</strong></summary>
+
+A database is more than a place to store information — it's about structuring data, defining relationships, and retrieving exactly what a system needs. My studies in relational databases and SQL showed me that most application logic eventually becomes a query.
+
+I practiced on **Oracle SQL**, working through queries, joins, aggregations, and subqueries — not as syntax to memorize, but as the language applications speak to their data.
+
+### 📚 Oracle SQL Fundamentals
+
+A documented walkthrough of everything I practiced: practical SQL examples, explanations, and execution screenshots. The reference was reviewed and approved by the university as an official scientific reference for the Database Systems course.
+
+[📂 View Oracle SQL Fundamentals](https://github.com/ahmedaldhmshidev-art/Oracle-SQL-Fundamentals)
+
 </details>
 
 <details>
-  <summary>
-    <img src="https://img.shields.io/badge/SOFTWARE_ENGINEERING_%26_ARCHITECTURE-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Software Engineering & Architecture" />
-  </summary>
-  <br />
-  <p><strong>Core Focus:</strong> System design, unidirectional data flow (UDF), separation of concerns (UI / Domain / Data layers), MVVM, and maintainable code.</p>
-  <p><strong>Applied Study:</strong> Analyzed Google's open-source <em>Now in Android</em> repository to adopt production-grade architecture patterns in my own Android apps.</p>
-  <p>
-    <a href="https://github.com/android/nowinandroid">
-      <img src="https://img.shields.io/badge/Now_in_Android_Study-3DDC84?style=flat-square&logo=android&logoColor=black" alt="Now in Android" />
-    </a>
-    <a href="https://github.com/ahmedaldhmshidev-art/Academic-Assignments/tree/main/Software-Engineering-Assignments">
-      <img src="https://img.shields.io/badge/SE_Assignments-181717?style=flat-square&logo=github" alt="SE Assignments" />
-    </a>
-  </p>
+<summary><strong>📋 Data Management & Office Automation</strong></summary>
+
+The relational concepts from my SQL studies don't live only in Oracle. Working with Microsoft Access and Excel, I applied the same thinking — tables, relationships, queries — to environments where no server exists. And with VBA, I crossed from writing queries to writing code that runs them.
+
+### 🗃️ Employee Management System — Microsoft Access
+
+Designed a complete employee database: tables, relationships, forms for data entry, and reports — the same design principles as my SQL work, delivered through a desktop tool any office can run.
+
+[📂 View Project](https://github.com/ahmedaldhmshidev-art/Access-Employee-Management-System)
+
+### 📈 Excel Functions & VBA
+
+Two sets of exercises: applying Excel functions to organize and analyze data, then moving to VBA to automate repetitive management tasks — formulas became code, and code became workflows.
+
+[📂 Excel Functions Practical Projects](https://github.com/ahmedaldhmshidev-art/Excel-Functions-Practical-Projects)
+
+[📂 Excel VBA Data Management](https://github.com/ahmedaldhmshidev-art/Excel-VBA-Data-Management)
+
 </details>
 
 <details>
-  <summary>
-    <img src="https://img.shields.io/badge/COMPILERS_%26_PROGRAMMING_LANGUAGES-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="Compilers & Programming Languages" />
-  </summary>
-  <br />
-  <p><strong>Core Focus:</strong> Lexical analysis (tokenization), problem-solving, OOP, and data analysis across C++, Python, and Dart.</p>
-  <ul>
-    <li><strong>C++ Lexical Analyzers:</strong> Basic and advanced analyzers classifying keywords, identifiers, and operators.</li>
-    <li><strong>Python & Dart:</strong> Assignments covering NumPy, Pandas, Matplotlib, OOP, inheritance, and enums.</li>
-  </ul>
-  <p>
-    <a href="https://github.com/ahmedaldhmshidev-art/Academic-Assignments/tree/main/%D8%A8%D9%86%D8%A7%D8%A1-%D9%85%D8%AA%D8%B1%D8%AC%D9%85%D8%A7%D8%AA-C%2B%2B-Compiler-Projects">
-      <img src="https://img.shields.io/badge/C++_Compilers-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++ Compilers" />
-    </a>
-    <a href="https://github.com/ahmedaldhmshidev-art/Academic-Assignments/tree/main/Python-Course-Assignments">
-      <img src="https://img.shields.io/badge/Python_Assignments-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python Assignments" />
-    </a>
-    <a href="https://github.com/ahmedaldhmshidev-art/Academic-Assignments/tree/main/Dart-Chapter-Assignments">
-      <img src="https://img.shields.io/badge/Dart_Assignments-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart Assignments" />
-    </a>
-  </p>
+<summary><strong>🏗️ Software Engineering & Architecture</strong></summary>
+
+Writing code that works is one thing; designing software that stays understandable, maintainable, and extensible is another. My Software Engineering studies covered development principles and system design — but the real shift came from studying how production code is structured.
+
+### 🏛️ Architecture Study — Now in Android (Google, open source)
+
+I studied Google's open-source Android app to see architecture decisions made by engineers shipping to millions: how UI, domain, and data layers stay separated, and why unidirectional data flow makes state predictable. Reading their code taught me more about MVVM than any diagram.
+
+[📂 View Now in Android](https://github.com/android/nowinandroid)
+
+### 🛠️ Applying Architecture in Android Projects
+
+I took the same discipline into my own apps: ViewModels holding UI state, Repositories as the single source of truth, Use Cases isolating business logic — structure that pays off every time a feature needs to change.
+
+### 📚 Software Engineering Assignments
+
+Course assignments covering SE concepts and exercises.
+
+[📂 View Assignments](https://github.com/ahmedaldhmshidev-art/Academic-Assignments/tree/main/Software-Engineering-Assignments)
+
 </details>
 
 <details>
-  <summary>
-    <img src="https://img.shields.io/badge/DATA_MANAGEMENT_%26_AUTOMATION-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Data Management & Automation" />
-  </summary>
-  <br />
-  <p><strong>Core Focus:</strong> Desktop relational databases, analytical formulas, and VBA workflow automation.</p>
-  <p><strong>Applied Projects:</strong> Built an Employee Management System in Microsoft Access (tables, relationships, forms, reports) alongside practical Excel & VBA automation suites.</p>
-  <p>
-    <a href="https://github.com/ahmedaldhmshidev-art/Access-Employee-Management-System">
-      <img src="https://img.shields.io/badge/Access_Employee_System-A4373A?style=flat-square&logo=microsoftaccess&logoColor=white" alt="Access Project" />
-    </a>
-    <a href="https://github.com/ahmedaldhmshidev-art/Excel-Functions-Practical-Projects">
-      <img src="https://img.shields.io/badge/Excel_Functions-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel Functions" />
-    </a>
-    <a href="https://github.com/ahmedaldhmshidev-art/Excel-VBA-Data-Management">
-      <img src="https://img.shields.io/badge/Excel_VBA-107C41?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel VBA" />
-    </a>
-  </p>
+<summary><strong>💻 Programming Languages & Practical Projects</strong></summary>
+
+Learning a language is not memorizing syntax — it's using it to solve problems, and occasionally, understanding how languages themselves work.
+
+### ⚙️ C++ Lexical Analyzer
+
+Built two lexical analyzers in C++ — a basic and an advanced version — that break source code into tokens, identifying and classifying keywords, identifiers, and operators. Writing a program that reads programs taught me what the compiler does long before it optimizes anything.
+
+[📂 View Compiler Projects](https://github.com/ahmedaldhmshidev-art/Academic-Assignments/tree/main/%D8%A8%D9%86%D8%A7%D8%A1-%D9%85%D8%AA%D8%B1%D8%AC%D9%85%D8%A7%D8%AA-C%2B%2B-Compiler-Projects)
+
+### 🐍 Python
+
+Practical assignments in problem-solving, text processing, and data analysis with NumPy, Pandas, and Matplotlib.
+
+[📂 View Python Assignments](https://github.com/ahmedaldhmshidev-art/Academic-Assignments/tree/main/Python-Course-Assignments)
+
+### 🎯 Dart
+
+Hands-on practice with functions, control flow, and object-oriented concepts — classes, inheritance, enums — the groundwork for Flutter.
+
+[📂 View Dart Assignments](https://github.com/ahmedaldhmshidev-art/Academic-Assignments/tree/main/Dart-Chapter-Assignments)
+
 </details>
 
 ---
 
-## 🚀 Featured Projects
+## 📱 Android Development
 
-### Android Development
+Android is where the architecture from my Software Engineering studies became real. Building with Kotlin and the Android SDK, I don't separate UI, logic, and data because a tutorial said so — but because I've felt the cost of mixing them when a feature needs to change.
 
-#### ChatterFlow — Real-Time Chat Application
-A full-featured messaging app with real-time conversations, typing indicators, unread counts, and live message statuses (`sent` / `delivered` / `seen`).
+My work covers the full stack of an app: XML layouts for UI, ViewModels holding state, Room for local persistence, Retrofit consuming REST APIs, and Firebase when the app needs a backend. Kotlin Coroutines and Flow keep asynchronous work off the main thread — and the UI responsive.
 
-- Account management (registration, profile updates, password changes) with bilingual (Arabic/English) and Light/Dark theme support.
-- Architected with MVVM, Repository, and Use Cases using Firestore for real-time sync and DataStore for local preferences.
-- **Tech:** `Kotlin` `XML` `Firebase Auth` `Cloud Firestore` `MVVM` `Coroutines` `StateFlow/SharedFlow` `DataStore` `Material 3`
+The projects below are where these pieces came together.
 
-[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github)](https://github.com/ahmedaldhmshidev-art/ChatterFlow-Android)
-[![Download APK](https://img.shields.io/badge/Download_APK-3DDC84?style=flat-square&logo=android&logoColor=white)](https://drive.google.com/file/d/1ik90zePMXKlf1uyM5PjgALP7ASfoOx0K/view?usp=drivesdk)
+### 💬 ChatterFlow — Real-Time Chat Application
+
+A complete messaging app: authentication, real-time conversations, and the small details that make chat feel alive — typing indicators, unread counts, and sent/delivered/seen statuses synced live between users.
+
+- Real-time messaging with live status indicators and typing awareness
+- Account management: registration, profile updates, and password changes
+- Arabic and English support with light and dark themes
+- Built on MVVM with Repository and Use Cases — Firestore handles the real-time layer, while DataStore manages local preferences
+
+**Tech:** Kotlin · XML · Firebase Auth · Cloud Firestore · MVVM · Coroutines · StateFlow/SharedFlow · DataStore · Material 3
+
+[📂 View Source Code](https://github.com/ahmedaldhmshidev-art/ChatterFlow-Android) · [⬇️ Download APK](https://drive.google.com/file/d/1ik90zePMXKlf1uyM5PjgALP7ASfoOx0K/view?usp=drivesdk)
+
+### 📰 News Explorer
+
+A country-based news app: browse countries, search by name with reactive queries, and read country-specific news — with offline-first caching so the last fetched data is always available.
+
+- Explore countries and view news tied to the selected one (REST Countries API + Currents API)
+- Reactive search using debounce, distinctUntilChanged, and flatMapLatest
+- Offline-first data access: Room cache loads before/alongside remote fetches
+- Clean mapping between DTOs, Room entities, and domain models
+- Structured UI states — Loading, Success, Empty, Error — with error normalization and retry
+
+**Tech:** Kotlin · XML · Retrofit · OkHttp · Gson · Room · Hilt · MVVM · Coroutines · Flow · StateFlow/SharedFlow · Navigation Component · Safe Args · Glide
+
+[📂 View Source Code](https://github.com/ahmedaldhmshidev-art/NewsExplorer-Android)
+
+### 🌐 Arabic-English Translator
+
+An offline-capable translator app with voice support: bidirectional Arabic ↔ English translation powered by on-device machine learning, instant translation as you type, audio playback for both source and translated text, and a local history of everything you've translated.
+
+- On-device translation with Google ML Kit — works offline once language models are downloaded
+- Real-time translation with debounced input change detection
+- Text-to-Speech playback for source and translated text
+- Local translation history: browse, review, and delete past translations
+- Built on MVVM with Repository — Room persists the history, DataStore keeps language preferences
+
+**Tech:** Kotlin · XML · Google ML Kit · Text-to-Speech · MVVM · Coroutines · StateFlow · Room · DataStore · ViewBinding
+
+[📂 View Source Code](https://github.com/ahmedaldhmshidev-art/Arabic-English-Translator) · [⬇️ Download APK](https://drive.google.com/file/d/12kUzC9O4liGeoHxT0YaDVuBZ71hjpQTH/view?usp=drivesdk)
+
+### 🛒 Products App
+
+An online/offline products app: fetch products from a REST API, cache them locally with Room, and keep browsing seamlessly whether you're connected or not.
+
+- Product list with a full details screen for each item
+- Offline support — cached products stay accessible without internet
+- Manual refresh in the toolbar to re-sync data on demand
+- Efficient image loading and caching
+
+**Tech:** Kotlin · XML · Retrofit · Room · MVVM · Coroutines · Navigation Component · RecyclerView · Glide
+
+[📂 View Source Code](https://github.com/ahmedaldhmshidev-art/products-online-offline)
+
+### 📝 Notes App
+
+A complete CRUD notes app against a remote REST API — the foundation project that came before ChatterFlow, focused on clean network operations and structured async handling.
+
+- Full CRUD cycle: GET all notes, POST new ones, PUT updates, DELETE removals
+- Automatic list refresh after every successful operation
+- Operation outcomes and errors modeled cleanly with a Result wrapper
+- MVVM separation between UI state and network logic
+
+**Tech:** Kotlin · XML · Retrofit · MVVM · Coroutines · RecyclerView · Result
+
+[📂 View Source Code](https://github.com/ahmedaldhmshidev-art/Notes-retrofit-crud-app)
 
 ---
 
-#### News Explorer — Offline-First News App
-A country-based news application powered by REST Countries API and Currents API with seamless offline-first caching.
+## 🧩 Flutter Development
 
-- Reactive search using `debounce`, `distinctUntilChanged`, and `flatMapLatest`.
-- Clean mapping between DTOs, Room entities, and domain models with structured UI states (`Loading`, `Success`, `Empty`, `Error`).
-- **Tech:** `Kotlin` `XML` `Retrofit` `OkHttp` `Gson` `Room` `Hilt` `MVVM` `Coroutines` `Flow` `Navigation Component` `Safe Args` `Glide`
+Flutter is where I translated the same architectural thinking into a cross-platform world — one codebase, one language, and the same discipline of keeping UI, state, and logic apart. Building with Dart and Material Design, I focus on composing screens from small, reusable widgets and making layouts that adapt instead of break.
 
-[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github)](https://github.com/ahmedaldhmshidev-art/NewsExplorer-Android)
+The project below is where these pieces came together.
 
----
+### 🛍️ Mobile Store UI
 
-#### Arabic-English Translator — On-Device ML Translator
-An offline-capable bidirectional translator (`Arabic ↔ English`) with voice playback and persistent local history.
+A responsive e-commerce UI prototype for a mobile phone shopping app: authentication screens, a product catalog, a working shopping cart flow, and layouts that adapt to different screen sizes — all in one Flutter codebase.
 
-- On-device translation via Google ML Kit (works fully offline once models are downloaded) with debounced real-time input.
-- Text-to-Speech playback for both source and translated text, plus Room-backed history management.
-- **Tech:** `Kotlin` `XML` `Google ML Kit` `Text-to-Speech` `MVVM` `Coroutines` `StateFlow` `Room` `DataStore` `ViewBinding`
+- Login and registration screens
+- Mobile phone product catalog with a dedicated details view
+- Shopping cart: add items, manage quantities, and remove products
+- Purchase confirmation screen
+- Responsive layouts adaptable to different screen sizes
 
-[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github)](https://github.com/ahmedaldhmshidev-art/Arabic-English-Translator)
-[![Download APK](https://img.shields.io/badge/Download_APK-3DDC84?style=flat-square&logo=android&logoColor=white)](https://drive.google.com/file/d/12kUzC9O4liGeoHxT0YaDVuBZ71hjpQTH/view?usp=drivesdk)
+**Tech:** Flutter · Dart · Material Design
 
----
-
-#### Products App & Notes App
-- **Products App (Online/Offline):** Fetches products via Retrofit, caches them locally in Room for offline browsing, and supports manual refresh & Glide image caching. [`Source Code`](https://github.com/ahmedaldhmshidev-art/products-online-offline)
-- **Notes App (REST CRUD):** Full `GET` / `POST` / `PUT` / `DELETE` CRUD cycle against a remote REST API with `Result`-based error handling and MVVM separation. [`Source Code`](https://github.com/ahmedaldhmshidev-art/Notes-retrofit-crud-app)
+[📂 View Source Code](https://github.com/ahmedaldhmshidev-art/MobileStore-Flutter)
 
 ---
 
-### Flutter & Web Development
+## 🌐 Web Development
 
-#### Mobile Store UI — Cross-Platform E-Commerce Prototype
-Responsive Flutter shopping app prototype featuring authentication flows, product catalog & details, shopping cart quantity management, and purchase confirmation.
-- **Tech:** `Flutter` `Dart` `Material Design`
+Web development is where I learned that an application is more than its pages — it's a full system: server-side logic, database operations, authentication, security, and deployment working together behind every click. Building with PHP and MySQL, I focused on understanding how the pieces connect, improving existing code, strengthening security, and shipping something people can actually use.
 
-[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github)](https://github.com/ahmedaldhmshidev-art/MobileStore-Flutter)
+The project below is where these pieces came together.
 
-#### Shopping Website — Full-Stack PHP & MySQL Store
-Deployed e-commerce platform refactored for improved security and functionality, featuring a customer checkout flow and an admin product management dashboard.
-- **Security:** Prepared statements, `password_hash()` / `password_verify()`, session ID regeneration after login, input validation, and role-based session access.
-- **Tech:** `PHP` `MySQL` `MySQLi` `HTML5` `CSS3` `Bootstrap` `Apache`
+### 🛒 Shopping Website
 
-[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github)](https://github.com/ahmedaldhmshidev-art/Shopping-Website)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://ahmedshop.infinityfreeapp.com/)
+A PHP and MySQL e-commerce web application — and more than that: taking an existing project, understanding its structure, improving its security and functionality, and deploying it online as a live, working store.
+
+- Full customer flow: registration, login, product browsing, shopping cart, and checkout
+- Admin dashboard: add, edit, and delete products to manage the catalog
+- Security improvements: prepared statements, `password_hash()` / `password_verify()`, session ID regeneration after login, and input validation
+- Session-based authentication separating administrator and customer access
+- Deployed online with demo accounts available for exploration
+
+**Tech:** PHP · MySQL · MySQLi · HTML5 · CSS3 · Bootstrap · Apache
+
+[📂 View Source Code](https://github.com/ahmedaldhmshidev-art/Shopping-Website) · [🌐 Live Demo](https://ahmedshop.infinityfreeapp.com/)
 
 ---
 
 ## 🛠️ Technical Skills
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | Kotlin, Java, Python, C++, Dart, PHP, SQL |
-| **Mobile** | Android SDK, XML, Jetpack Libraries, Flutter, Material Design, MVVM, Repository, Use Cases, Coroutines, Flow/StateFlow/SharedFlow, Room, Retrofit, Firebase, DataStore, Hilt, Navigation Component |
-| **Web & Backend** | PHP, MySQL, MySQLi, HTML5, CSS3, Bootstrap, Session Management, Auth, CRUD |
-| **Databases** | Oracle SQL, MySQL, SQLite, Relational Modeling |
-| **AI & Data** | OpenCV, Google ML Kit, NumPy, Pandas, Matplotlib, Weka |
-| **Tools & Env** | Git, GitHub, Android Studio, VS Code, IntelliJ IDEA, PyCharm, Linux, Windows, WampServer, Apache, phpMyAdmin |
+### 💻 Programming Languages
+
+Kotlin · Java · Python · C++ · Dart · PHP · SQL
+
+### 📱 Mobile Development
+
+- Android SDK · XML · Jetpack Libraries
+- Flutter · Material Design
+- MVVM · Repository Pattern · Use Cases
+- Kotlin Coroutines · Flow · StateFlow · SharedFlow
+- Room · Retrofit · Firebase · DataStore
+- Hilt · Navigation Component
+
+### 🌐 Web Development
+
+- PHP · MySQL · MySQLi
+- HTML5 · CSS3 · Bootstrap
+- Session Management · Authentication · CRUD Operations
+
+### 🗄️ Databases
+
+- Oracle SQL · MySQL · SQLite
+- Database Design · Relational Modeling · SQL Queries
+
+### 🤖 AI & Data
+
+- OpenCV · Google ML Kit
+- NumPy · Pandas · Matplotlib
+- Weka · Machine Learning Fundamentals
+
+### 🔧 Tools & Development Environment
+
+- Git · GitHub
+- Android Studio · Visual Studio Code
+- IntelliJ IDEA · PyCharm
+- Linux · Windows
+- WampServer · Apache · phpMyAdmin
 
 ---
 
 ## 🔭 Currently Exploring
 
-- **Software Engineering & System Design:** Studying production-grade architectures and maintainable design patterns in open-source projects.
-- **Backend & System Integration:** Deepening expertise in REST APIs, authentication flows, and end-to-end mobile-to-backend architecture.
-- **AI & LLMs:** Exploring LLM APIs, Retrieval-Augmented Generation (RAG), embeddings, and semantic search for practical applications.
+I'm expanding my focus beyond building individual applications toward understanding how complete software systems are designed, integrated, and maintained.
+
+### 🏗️ Software Engineering & System Design
+
+- Studying production-grade architectures through open-source projects.
+- Improving my understanding of software architecture, design patterns, and maintainable code.
+- Exploring how different system components communicate and work together.
+
+### 🔌 Backend & System Integration
+
+- Deepening my understanding of REST APIs, networking, authentication, and backend architecture.
+- Exploring how mobile applications, backend services, and databases integrate into complete systems.
+
+### 🤖 Artificial Intelligence & LLMs
+
+- Exploring Large Language Models (LLMs), AI APIs, and practical AI integration.
+- Learning about Retrieval-Augmented Generation (RAG), embeddings, and semantic search.
+- Exploring how AI can solve real problems beyond simple chatbot applications.
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GitHub Statistics
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ahmedaldhmshidev-art&show_icons=true&hide_border=true&theme=transparent" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedaldhmshidev-art&layout=compact&hide_border=true&theme=transparent" height="165" alt="Top Languages" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=ahmedaldhmshidev-art&hide_border=true&theme=transparent" alt="GitHub Streak" />
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ahmedaldhmshidev-art&show_icons=true&hide_border=true&theme=transparent" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedaldhmshidev-art&layout=compact&hide_border=true&theme=transparent" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ahmedaldhmshidev-art&hide_border=true&theme=transparent" />
+</p>
 
 ---
 
-<div align="center">
+## 📫 Contact
 
-Open to learning opportunities, collaboration, and connecting with developers.
+I'm open to learning opportunities, collaboration, and connecting with developers.
 
-**[Email](mailto:ahmed.aldhmshi.dev@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/ahmed-ali-aldhmshi-603889406)** · **[GitHub](https://github.com/ahmedaldhmshidev-art)** · **[WhatsApp](https://wa.me/967771091519)**
-
-</div>
+<p align="center">
+  <a href="mailto:ahmed.aldhmshi.dev@gmail.com">Email</a> ·
+  <a href="https://www.linkedin.com/in/ahmed-ali-aldhmshi-603889406">LinkedIn</a> ·
+  <a href="https://github.com/ahmedaldhmshidev-art">GitHub</a> ·
+  <a href="https://wa.me/967771091519">WhatsApp</a>
+</p>
